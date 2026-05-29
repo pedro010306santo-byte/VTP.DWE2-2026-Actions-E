@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  EC2_HOST: ${{ secrets.EC2_HOST || vars.EC2_HOST || '32.194.241.171' }}
+  EC2_HOST: ${{ secrets.EC2_HOST || vars.EC2_HOST || '3.239.151.195' }}
   EC2_USER: ${{ secrets.EC2_USER || vars.EC2_USER || 'ubuntu' }}
   DEPLOY_PATH: ${{ vars.EC2_DEPLOY_PATH || '/var/www/html/hdcevents' }}
   APP_NAME: ${{ vars.APP_NAME || 'HDC_Events' }}
